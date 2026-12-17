@@ -6,3 +6,4 @@ screenshots
 *.log
 .env
 .env.*
+!bitcoin-rechner/dist/
